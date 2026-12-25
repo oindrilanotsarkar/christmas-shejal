@@ -737,7 +737,7 @@ function withinStar(point: Point) {
   return inside;
 }
 const star: Array<Point & { glyph: string }> = [];
-const starLetters = ['M', 'E', 'E', 'T', 'A'];
+const starLetters = ['s', 'h', 'e', 'j', 'a', 'l'];
 
 for (let y = 25; y <= 111; y += 6.2) {
   for (let x = 409; x <= 491; x += 6.8) {
